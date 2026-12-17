@@ -1,0 +1,22 @@
+# Database and private credentials
+db.php
+config/sms_config.php
+.env
+.env.*
+
+# Database backups and exports
+*.sql
+*.sql.zip
+
+# Temporary and log files
+*.log
+*.tmp
+*.bak
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor settings
+.vscode/
